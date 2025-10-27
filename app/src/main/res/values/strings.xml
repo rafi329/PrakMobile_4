@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">PrakMobile_4</string>
+
+    <string-array name="status_array">
+        <item>Belum Menikah</item>
+        <item>Menikah</item>
+    </string-array>
+</resources>
